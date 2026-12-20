@@ -1,0 +1,23 @@
+PIXEL QUEST - pacote preparado para compilacao Android
+
+Conteudo:
+- main.py: codigo principal do jogo Pygame
+- buildozer.spec: configuracao inicial do Buildozer/python-for-android
+
+IMPORTANTE:
+Este pacote ainda NAO e um APK. A compilacao precisa ser feita em um ambiente Linux
+com Buildozer, Android SDK/NDK e dependencias de compilacao instaladas.
+
+Comandos em Linux (Ubuntu):
+1) sudo apt update
+2) sudo apt install -y git zip unzip openjdk-17-jdk python3-pip python3-venv \
+   build-essential ccache libffi-dev libssl-dev
+3) python3 -m venv .venv
+4) source .venv/bin/activate
+5) pip install --upgrade pip setuptools wheel buildozer cython
+6) Na pasta deste projeto, execute: buildozer android debug
+
+O APK, se a compilacao terminar com sucesso, sera criado na pasta bin/.
+A disponibilidade/compatibilidade da receita pygame deve ser confirmada no ambiente
+Buildozer utilizado; se falhar, sera necessario ajustar a receita ou a estrategia de
+empacotamento para Android.
